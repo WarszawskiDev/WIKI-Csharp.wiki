@@ -13,3 +13,7 @@
 > * Klasa statyczna może mieć konstruktor (musi być jako static), ale służy on tylko do wypełnienia properties w niej zawartych i to tylko raz w momencie pierwszego odwołania do klasy statycznej
 > * Po klasach statycznych nie można dziedziczyć
 > * Klasa statyczna nie może dziedziczyć po niczym
+
+### Co to jest konstruktor statyczny?
+> * Konstruktor klasy statycznej wywoływany tylko raz do zainicjalizowania jej początkowych wartości.
+Wywoływany jest w momencie odwołania do klasy statycznej.
