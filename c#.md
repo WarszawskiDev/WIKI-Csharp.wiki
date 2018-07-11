@@ -1,6 +1,6 @@
 # Our set of refreshing answer and questions, to help me make my knowledge about c# up to date.
 
-## Modyfikatory dostępu
+## Modyfikatory
 
 **Wyjaśnij znaczenie sealed?**
 > * sprawaia, że po klasie nie można dziedziczyć
@@ -28,6 +28,26 @@ Wywoływany jest w momencie odwołania do klasy statycznej.
 **protected internal?**
 Jak coś oznaczymy w ten sposób, to będzie to protected **lub** internal. Jest to wyjątek kiedy nie ma **&&**, tylko **||**
 
+**constant**
+> * Wartość nie może być zmieniana w trakcie działania programu. Musi być deklarowana przed kompilacją.
+
+**readonly**
+> * Wartość może być modyfikowana w trakcie działania programu w konstruktorze lub w czasie deklaracji.
+
+**extern**
+> * Deklaruje metodę, która jest zaimplementowana w zewnętrznej bibliotece. Często stosowany z **DllImport** 
+
+##Parametry metod
+
+**in**
+> * ---
+
+**out**
+> * ---
+
+**ref**
+> * --- 
+
 ## Typy
 
 **Array**
@@ -44,14 +64,26 @@ Jak coś oznaczymy w ten sposób, to będzie to protected **lub** internal. Jest
 > * Nie może być wielowymiarowa
 
 **Jagged Arrays(Tablica tablic)**
-> *Tablica której elementami są inne tablice
+> * Tablica której elementami są inne tablice
 
 **Value types(Typy wartościowe)**
-> *Składowane są na stosie (**stack**)
-> *Występują: bool, byte, char, decimal, double, enum, float, int, long, sbyte, short, struct, uint, ulong, ushort
+> * Składowane są na stosie (**stack**)
+> * Występują: bool, byte, char, decimal, double, enum, float, int, long, sbyte, short, struct, uint, ulong, ushort
 
 **Reference Types(Typy odwołań/Typy referencyjne)**
-> *Składowane są na stercie (**heap**)
-> *Występują: class, delegate, dynamic, interface, object, string
+> * Składowane są na stercie (**heap**)
+> * Występują: class, delegate, dynamic, interface, object, string
 
+**Generyczne**
+> * Sprawiają, że kod jest bardziej reużywalny
+> * Zapisujemy je w nawiasach trójkątnych <T>
+> * Namepsace System.Collections -> System.Collections.Generic
 
+**Hashtable**
+> * Może przechowywać rózne typy
+> * Wszystko po wrzuceniu zamienia się na object
+> * Elementy dostępne są po kluczu
+
+**Dictionary**
+> * Trzyma elementy jednego typu
+> * Elementy dostępne są po kluczu
