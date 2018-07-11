@@ -25,3 +25,22 @@ Jak coś oznaczymy w ten sposób, to będzie to protected **lub** internal. Jest
 
 ## Typy
 
+**Array**
+> * Array, to inaczej tablica
+> * Przechowuje wartości jednego typu
+> * Ma z góry ustalony rozmiar
+> * Jest bardzo wydajna, bo jej elementy ułożone są po koleji w pamięci
+> * Może być wielowymiarowa
+
+**ArrayList**
+> * Może przchowywać wartości różnych typów
+> * Nie ma określonego rozmiaru
+> * Jest wolniejsza bo jej elementy są rozrzucone po pamięci
+> * Nie może być wielowymiarowa
+
+**Jagged Arrays(Tablica tablic)**
+> *Tablica której elementami są inne tablice
+
+Value types(Typy wartościowe)
+> *Składowane są na stosie (**stack**)
+> *Typy wartościowe w C#: bool, byte, char, decimal, double, enum, float, int, long, sbyte, short, struct, uint, ulong, ushort
