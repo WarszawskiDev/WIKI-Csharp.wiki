@@ -2,11 +2,11 @@
 
 ## Modyfikatory dostępu
 
-### Wyjaśnij znaczenie sealed?
+**Wyjaśnij znaczenie sealed?**
 > * sprawaia, że po klasie nie można dziedziczyć
 > * sprawia, że metoda nie może zostać przesłonięta. Każda metoda z domysłu jest **sealed**. Jeżeli mamy metodę wirtualną (**virtual**) i chcemy, żeby przestała być **virtual** po którymś override, to robimy **sealed override**, dzięki czemu nie może ona być dalej przesłaniana.
 
-### Do czego służy static?
+**Do czego służy static?**
 > * Modyfikator dostępu
 > * Sprawia, że nie możemy utworzyć instancji klasy
 > * Pozwala na odwoływanie się do metod i pól klasy bez konieczności tworzenia jej instancji
@@ -16,11 +16,12 @@
 > * Po klasach statycznych nie można dziedziczyć
 > * Klasa statyczna nie może dziedziczyć po niczym
 
-### Co to jest konstruktor statyczny?
+**Co to jest konstruktor statyczny?**
 > * Konstruktor klasy statycznej wywoływany tylko raz do zainicjalizowania jej początkowych wartości.
 Wywoływany jest w momencie odwołania do klasy statycznej.
 
-### Czym jest modyfikator dostępu protected internal?
+**Czym jest protected internal?**
 Jak coś oznaczymy w ten sposób, to będzie to protected **lub** internal. Jest to wyjątek kiedy nie ma **&&**, tylko **||**
 
 ## Typy
+
