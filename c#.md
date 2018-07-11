@@ -92,8 +92,7 @@ Jak coś oznaczymy w ten sposób, to będzie to protected **lub** internal. Jest
 > * Są to typy bez narzuconej z góry struktury
 > * Tworzymy jest w taki sposób var test = new { Prop1 = "aa", Prop2 = 1 }
 
-**collection types**
-> * Typy kolekcji
+**collection types (Typy kolekcji)**
 > - Dictionary
 > - Sorted Dictionary
 > - List
@@ -106,4 +105,24 @@ Jak coś oznaczymy w ten sposób, to będzie to protected **lub** internal. Jest
 > - ArrayList
 > - Bit Array
 > - HashTable
+
+## Zarządzanie pamięcią
+
+**using**
+
+> * using wykorzystywany jest do automatycznego zwalniania zasobu po wyjściu z niego
+> * jak w suingu poleci exception, to zasoby są również zwalniane
+> * obiekt w usingu nie może być modyfikowany ani nadpisywany
+
+**dispose**
+> * dispose służy do zwalniania zasobów niezarządzalnych
+> * Implementuje interfejs IDisposable
+> * Może być wywoływany ręcznie
+
+**finalizer (destruktor)**
+> * Wywoływany jest przez garbage collector i tylko przez garbage collector przed usunięciem obiektu z pamięci
+> * Może być modyfikowany
+> * Generalnie lepiej go nie modyfikować bez dokładnej wiedzy jak działa bo można zrobić loca na pamięci
+> * Nie może być wywoływany ręcznie z poziomu kodu
+> * Tworzymy go w taki sposób ~Car() { }
 
