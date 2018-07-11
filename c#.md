@@ -20,7 +20,12 @@
 > * Konstruktor klasy statycznej wywoływany tylko raz do zainicjalizowania jej początkowych wartości.
 Wywoływany jest w momencie odwołania do klasy statycznej.
 
-**Czym jest protected internal?**
+**internal**
+> * Oznacza, że property, metoda, klasa lub cokolwiek innego może być dostępne jedynie z obecnego assembly (projektu/dllki).
+> * Powinno być zawsze najczęściej jak to możliwe
+
+
+**protected internal?**
 Jak coś oznaczymy w ten sposób, to będzie to protected **lub** internal. Jest to wyjątek kiedy nie ma **&&**, tylko **||**
 
 ## Typy
@@ -41,6 +46,12 @@ Jak coś oznaczymy w ten sposób, to będzie to protected **lub** internal. Jest
 **Jagged Arrays(Tablica tablic)**
 > *Tablica której elementami są inne tablice
 
-Value types(Typy wartościowe)
+**Value types(Typy wartościowe)**
 > *Składowane są na stosie (**stack**)
-> *Typy wartościowe w C#: bool, byte, char, decimal, double, enum, float, int, long, sbyte, short, struct, uint, ulong, ushort
+> *Występują: bool, byte, char, decimal, double, enum, float, int, long, sbyte, short, struct, uint, ulong, ushort
+
+**Reference Types(Typy odwołań/Typy referencyjne)**
+> *Składowane są na stercie (**heap**)
+> *Występują: class, delegate, dynamic, interface, object, string
+
+
