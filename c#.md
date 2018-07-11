@@ -87,3 +87,23 @@ Jak coś oznaczymy w ten sposób, to będzie to protected **lub** internal. Jest
 **Dictionary**
 > * Trzyma elementy jednego typu
 > * Elementy dostępne są po kluczu
+
+**Typy Anonimowe**
+> * Są to typy bez narzuconej z góry struktury
+> * Tworzymy jest w taki sposób var test = new { Prop1 = "aa", Prop2 = 1 }
+
+**collection types**
+> * Typy kolekcji
+> - Dictionary
+> - Sorted Dictionary
+> - List
+> - SortedList
+> - LinkedList
+> - HashSet
+> - SortedSet
+> - Stack (kładzie na górę, zdejmuje z góry)
+> - Queue (kładzie na górę, zdejmuje z dołu)
+> - ArrayList
+> - Bit Array
+> - HashTable
+
