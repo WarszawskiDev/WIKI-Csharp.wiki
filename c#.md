@@ -106,7 +106,7 @@ Jak coś oznaczymy w ten sposób, to będzie to protected **lub** internal. Jest
 > - Bit Array
 > - HashTable
 
-## Zarządzanie pamięcią
+## Zarządzanie pamięcią i obiektami
 
 **using**
 
@@ -125,4 +125,36 @@ Jak coś oznaczymy w ten sposób, to będzie to protected **lub** internal. Jest
 > * Generalnie lepiej go nie modyfikować bez dokładnej wiedzy jak działa bo można zrobić loca na pamięci
 > * Nie może być wywoływany ręcznie z poziomu kodu
 > * Tworzymy go w taki sposób ~Car() { }
+
+**Circural reference (Odwołanie cykliczne)**
+> * Odwołanie cykliczne
+> * Obiekt A ma referencję do B, a B do A
+> * Obchpdzomy poprzez dodanie interfejsu
+
+**Boxing**
+> * Jest to proces konwersji z value type na reference type
+
+**Unboxing**
+> * Konwersja typu referencyjnego na typ wartościowy
+
+**Czym jest Wątek(Thread)**
+> * Wątek to tak jakby część uruchomienia programu
+> * W obrębie procesu możemy mieć wiele wątków
+> * Wątki mogą dzielić między sobą pamięć
+> * Synchroniczna apka webowa ma jeden wątek per request
+
+**Stany wątków**
+> * Unstarted
+> * Ready
+> * Not Runnable
+> * Dead
+
+**Metody i pola wątku**
+ > * CurrentCulture
+ > * CurrentThread
+ > * CurrentContext
+ > * IsAlive
+ > * IsThreadPoolThread
+ > * IsBackground
+ > * Priority
 
