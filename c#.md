@@ -1,4 +1,4 @@
-# Our set of refreshing answer and questions, to help me make my knowledge about c# up to date.
+# My set of refreshing answer and questions about c#.
 
 ## Modyfikatory
 
