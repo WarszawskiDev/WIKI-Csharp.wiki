@@ -183,3 +183,10 @@ Jak coś oznaczymy w ten sposób, to będzie to protected **lub** internal. Jest
 **Podpinanie/odpinanie kolejnych metod pod delegat**
 > * **+=** / **-=**
 
+**Zastosowanie delegatów**
+> * Callback Mechanism - wywoływanie kodu przekazywanego do metody jako kod
+> * Asynchronous Processing
+> * Abstract and Encapsulate method
+> * Multicasting
+> * Ukrywanie metod (Hermetyzacja)
+> * Multicasting -> wywoływanie wielu rzeczy na raz
