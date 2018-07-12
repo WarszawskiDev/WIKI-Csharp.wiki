@@ -271,7 +271,18 @@ Lock służy do blokowania dostępu do bloku kodu jedynie dla jednego wątku. Za
 > * Exception
 
 
+## Atrybuty
+
+> !!!DOCZYTAJ KONIECZNIE!!!
+
+**Typy testów jednostkowych**
+> * Positive
+> * Negative
+> * Exception
+
+
 ## Pozostałe
+
 
 **Wyjaśnij co to jest namespace**
 > * Namespace w c# jest to taki kontener na klasy. Używamy ich do grupowania klas w kontenery.
