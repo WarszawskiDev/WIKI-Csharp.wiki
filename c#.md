@@ -271,14 +271,15 @@ Lock służy do blokowania dostępu do bloku kodu jedynie dla jednego wątku. Za
 > * Exception
 
 
-## Atrybuty
-
-> !!!DOCZYTAJ KONIECZNIE!!!
-
 **Typy testów jednostkowych**
 > * Positive
 > * Negative
 > * Exception
+
+
+## Atrybuty
+
+> !!!DOCZYTAJ KONIECZNIE!!!
 
 
 ## Pozostałe
