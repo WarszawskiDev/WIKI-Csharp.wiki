@@ -2,6 +2,7 @@
 
 ## Modyfikatory i słówka kluczowe
 
+
 **Wyjaśnij znaczenie sealed?**
 > * sprawaia, że po klasie nie można dziedziczyć
 > * sprawia, że metoda nie może zostać przesłonięta. Każda metoda z domysłu jest **sealed**. Jeżeli mamy metodę wirtualną (**virtual**) i chcemy, żeby przestała być **virtual** po którymś override, to robimy **sealed override**, dzięki czemu nie może ona być dalej przesłaniana.
@@ -45,7 +46,9 @@ Lock służy do blokowania dostępu do bloku kodu jedynie dla jednego wątku. Za
 **break**
 > * wychodzi z pentli
 
+
 ##Parametry metod
+
 
 **in**
 > * ---
@@ -58,6 +61,8 @@ Lock służy do blokowania dostępu do bloku kodu jedynie dla jednego wątku. Za
 
 
 ##Operatory
+
+
 **as**
 > * Rzutuje obiekt na typ/klasę
 
@@ -68,7 +73,9 @@ Lock służy do blokowania dostępu do bloku kodu jedynie dla jednego wątku. Za
 > * Może być stosowany z nullable types i reference types.
 > * **variable = A ?? B** Jeżeli nie jest nullem, to variable przyjmie A, a jak A jest nullem, to variable przyjmie wartość B
 
+
 ## Typy
+
 
 **Array**
 > * Array, to inaczej tablica
@@ -126,7 +133,9 @@ Lock służy do blokowania dostępu do bloku kodu jedynie dla jednego wątku. Za
 > - Bit Array
 > - HashTable
 
+
 ## Zarządzanie pamięcią i obiektami
+
 
 **using**
 
@@ -183,7 +192,9 @@ Lock służy do blokowania dostępu do bloku kodu jedynie dla jednego wątku. Za
 > * połączenia z socketami
 > * połączenie z bazą danych
 
+
 ##Delegaty
+
 
 **Co to jest delegat?**
 > * Delegat to jest taki wskaźnik na funkcje. Trzyma referencję do metody. W C++ podobny mechanizm to wskaźniki.
@@ -219,6 +230,7 @@ Lock służy do blokowania dostępu do bloku kodu jedynie dla jednego wątku. Za
 
 ##Metody i klas wbudowane
 
+
 **StringBuilder**
 > * Służy do tworzenie stringa.
 > * Jest to taki **mutable** string.
@@ -230,6 +242,33 @@ Lock służy do blokowania dostępu do bloku kodu jedynie dla jednego wątku. Za
 
 **System.Array.CopyTo()**
 > * Kopiuje do istniejącej tablicy, równiez płytko (ta sama referencja)
+
+
+##Obsługa błędów
+
+
+**Kiedy w bloku try lub try catch nie wchodzimy do sekcji final
+> * Nigdy. Do sekcji final wchodzimy zawsze.
+
+**throw ex vs throw
+> * **throw ex** przekazuje dalej stack trace
+> * **throw** rzuca nowym stack trace
+
+**Wymień główne typy błędów c#**
+> * Compile time errors
+> * Run time errors
+ 
+**Jak damy return w bloku try, to finally i tak się wywoła?**
+> Tak
+
+
+##Testowanie
+
+
+**Typy testów jednostkowych**
+> * Positive
+> * Negative
+> * Exception
 
 
 ##Pozostałe
@@ -255,19 +294,3 @@ Lock służy do blokowania dostępu do bloku kodu jedynie dla jednego wątku. Za
 **Czym sa indeksery**
 > * Indeksery zapewniają dostęp do List taki jak do Tablic, czyli po indeksie
 > public T this[int t] { get { return myArr[t]; } set { myArr[t] = value; } } myArr - **pole** klasy
-
-##Obsługa błędów
-
-**Kiedy w bloku try lub try catch nie wchodzimy do sekcji final
-> * Nigdy. Do sekcji final wchodzimy zawsze.
-
-**throw ex vs throw
-> * **throw ex** przekazuje dalej stack trace
-> * **throw** rzuca nowym stack trace
-
-**Wymień główne typy błędów c#**
-> * Compile time errors
-> * Run time errors
- 
-**Jak damy return w bloku try, to finally i tak się wywoła?**
-> Tak
