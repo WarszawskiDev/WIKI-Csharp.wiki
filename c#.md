@@ -1,6 +1,6 @@
 # My set of refreshing answer and questions about c#.
 
-## Modyfikatory
+## Modyfikatory i słówka kluczowe
 
 **Wyjaśnij znaczenie sealed?**
 > * sprawaia, że po klasie nie można dziedziczyć
@@ -24,7 +24,6 @@ Wywoływany jest w momencie odwołania do klasy statycznej.
 > * Oznacza, że property, metoda, klasa lub cokolwiek innego może być dostępne jedynie z obecnego assembly (projektu/dllki).
 > * Powinno być zawsze najczęściej jak to możliwe
 
-
 **protected internal?**
 Jak coś oznaczymy w ten sposób, to będzie to protected **lub** internal. Jest to wyjątek kiedy nie ma **&&**, tylko **||**
 
@@ -35,7 +34,16 @@ Jak coś oznaczymy w ten sposób, to będzie to protected **lub** internal. Jest
 > * Wartość może być modyfikowana w trakcie działania programu w konstruktorze lub w czasie deklaracji.
 
 **extern**
-> * Deklaruje metodę, która jest zaimplementowana w zewnętrznej bibliotece. Często stosowany z **DllImport** 
+> * Deklaruje metodę, która jest zaimplementowana w zewnętrznej bibliotece. Często stosowany z **DllImport**
+
+**Co to jest lock**
+Lock służy do blokowania dostępu do bloku kodu jedynie dla jednego wątku. Zapis: **lock(object) {}**
+
+**continue**
+> * Porzuca obecną iterację pętli i przechodzi do kolejnej
+
+**break**
+> * wychodzi z pentli
 
 ##Parametry metod
 
@@ -47,6 +55,18 @@ Jak coś oznaczymy w ten sposób, to będzie to protected **lub** internal. Jest
 
 **ref**
 > * --- 
+
+
+##Operatory
+**as**
+> * Rzutuje obiekt na typ/klasę
+
+**is**
+> * Sprawdza, czy obiekt jest danego typu. Porównuje obiekt z typem. Zwraca **boolean**
+
+**??**
+> * Może być stosowany z nullable types i reference types.
+> * **variable = A ?? B** Jeżeli nie jest nullem, to variable przyjmie A, a jak A jest nullem, to variable przyjmie wartość B
 
 ## Typy
 
@@ -158,6 +178,11 @@ Jak coś oznaczymy w ten sposób, to będzie to protected **lub** internal. Jest
  > * IsBackground
  > * Priority
 
+**Zasoby niezarządzalne**
+> * strumienie do plików
+> * połączenia z socketami
+> * połączenie z bazą danych
+
 ##Delegaty
 
 **Co to jest delegat?**
@@ -165,7 +190,7 @@ Jak coś oznaczymy w ten sposób, to będzie to protected **lub** internal. Jest
 > * Delegaty są type safe. Przechowują określony typ funkcji (parametry wejściowe/wyjściowe)
 > * Delegat ma określony typ danych wejściowych i wyjściowych
 
-**ypy delegatów**
+**Typy delegatów**
 > * Single - przypięta jedna metoda
 > * Multicast - przypięta więcej niż jedna metoda do delegata
 > * Generic - Delegaty generyczne. Po kilkanaście przeciążeń
@@ -190,3 +215,59 @@ Jak coś oznaczymy w ten sposób, to będzie to protected **lub** internal. Jest
 > * Multicasting
 > * Ukrywanie metod (Hermetyzacja)
 > * Multicasting -> wywoływanie wielu rzeczy na raz
+
+
+##Metody i klas wbudowane
+
+**StringBuilder**
+> * Służy do tworzenie stringa.
+> * Jest to taki **mutable** string.
+> * Możemy na nim operować, usuwać, dodawać, wstawiać, podmieniać znaki
+> * Nie można po nim dziedziczyć
+
+**System.Array.Clone()**
+> * Tworzy nową tablicę z płytką kopią obiektów (ta sama referencja)
+
+**System.Array.CopyTo()**
+> * Kopiuje do istniejącej tablicy, równiez płytko (ta sama referencja)
+
+
+##Pozostałe
+
+**Wyjaśnij co to jest namespace**
+> * Namespace w c# jest to taki kontener na klasy. Używamy ich do grupowania klas w kontenery.
+> * Słówko **using** pozwala na użycie namespace w innym namespace.
+> * Jest to swego rodzaju hermetyzacja, bo ukrywa :)
+
+**Czy da się ukryć metodę nie wirtualną?**
+> * Nie, ale można ja przesłonić poprzez słówko kluczowe **new** przed nazwą
+
+**Czy można przesłonić metodę **private virtual?**
+> * Nie, bo nie jest widoczna
+
+**Co oznacza assembly?**
+> * Assembly, to projekt (.csproj/dllka)
+
+**Copy constructor**
+> * Jest to konstruktor przyjmujący obiekt takiego samego typu jak klasa w której jest zawarty
+> * Słóży do tworzenie nawej instancji klasy na podstawie istniejącego obiektu tej samej klasy
+
+**Czym sa indeksery**
+> * Indeksery zapewniają dostęp do List taki jak do Tablic, czyli po indeksie
+> public T this[int t] { get { return myArr[t]; } set { myArr[t] = value; } } myArr - **pole** klasy
+
+##Obsługa błędów
+
+**Kiedy w bloku try lub try catch nie wchodzimy do sekcji final
+> * Nigdy. Do sekcji final wchodzimy zawsze.
+
+**throw ex vs throw
+> * **throw ex** przekazuje dalej stack trace
+> * **throw** rzuca nowym stack trace
+
+**Wymień główne typy błędów c#**
+> * Compile time errors
+> * Run time errors
+ 
+**Jak damy return w bloku try, to finally i tak się wywoła?**
+> Tak
