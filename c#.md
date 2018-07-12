@@ -282,6 +282,11 @@ Lock służy do blokowania dostępu do bloku kodu jedynie dla jednego wątku. Za
 > !!!DOCZYTAJ KONIECZNIE!!!
 
 
+## Eventy
+
+> !!!DOCZYTAJ KONIECZNIE!!!
+
+
 ## Pozostałe
 
 
