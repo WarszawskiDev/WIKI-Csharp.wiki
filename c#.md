@@ -47,7 +47,7 @@ Lock służy do blokowania dostępu do bloku kodu jedynie dla jednego wątku. Za
 > * wychodzi z pentli
 
 
-##Parametry metod
+## Parametry metod
 
 
 **in**
@@ -60,7 +60,7 @@ Lock służy do blokowania dostępu do bloku kodu jedynie dla jednego wątku. Za
 > * --- 
 
 
-##Operatory
+## Operatory
 
 
 **as**
@@ -193,7 +193,7 @@ Lock służy do blokowania dostępu do bloku kodu jedynie dla jednego wątku. Za
 > * połączenie z bazą danych
 
 
-##Delegaty
+## Delegaty
 
 
 **Co to jest delegat?**
@@ -228,7 +228,7 @@ Lock służy do blokowania dostępu do bloku kodu jedynie dla jednego wątku. Za
 > * Multicasting -> wywoływanie wielu rzeczy na raz
 
 
-##Metody i klas wbudowane
+## Metody i klas wbudowane
 
 
 **StringBuilder**
@@ -244,7 +244,7 @@ Lock służy do blokowania dostępu do bloku kodu jedynie dla jednego wątku. Za
 > * Kopiuje do istniejącej tablicy, równiez płytko (ta sama referencja)
 
 
-##Obsługa błędów
+## Obsługa błędów
 
 
 **Kiedy w bloku try lub try catch nie wchodzimy do sekcji final
@@ -262,7 +262,7 @@ Lock służy do blokowania dostępu do bloku kodu jedynie dla jednego wątku. Za
 > Tak
 
 
-##Testowanie
+## Testowanie
 
 
 **Typy testów jednostkowych**
@@ -271,7 +271,7 @@ Lock służy do blokowania dostępu do bloku kodu jedynie dla jednego wątku. Za
 > * Exception
 
 
-##Pozostałe
+## Pozostałe
 
 **Wyjaśnij co to jest namespace**
 > * Namespace w c# jest to taki kontener na klasy. Używamy ich do grupowania klas w kontenery.
