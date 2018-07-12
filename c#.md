@@ -158,3 +158,28 @@ Jak coś oznaczymy w ten sposób, to będzie to protected **lub** internal. Jest
  > * IsBackground
  > * Priority
 
+##Delegaty
+
+**Co to jest delegat?**
+> * Delegat to jest taki wskaźnik na funkcje. Trzyma referencję do metody. W C++ podobny mechanizm to wskaźniki.
+> * Delegaty są type safe. Przechowują określony typ funkcji (parametry wejściowe/wyjściowe)
+> * Delegat ma określony typ danych wejściowych i wyjściowych
+
+**ypy delegatów**
+> * Single - przypięta jedna metoda
+> * Multicast - przypięta więcej niż jedna metoda do delegata
+> * Generic - Delegaty generyczne. Po kilkanaście przeciążeń
+
+**Delegaty generyczne**
+> * **Func** - przyjmuje parametry wejściowe (maksymalnie 17), zwraca wartość
+> * **Action** - przyjmuje parametry wyjściowe, nie zwraca wartości (void)
+> * **Predicate** - przyjmuje jeden parametr wejściowy, zwraca **boolean**
+
+**Wywoływanie funkcji podpiętych pod delegat**
+> * **Invoke()** - synchronicznie
+> * **BeginInvoke()** - asynchronicznie
+> * Można też normalnie jak zwykłą funkcję
+
+**Podpinanie/odpinanie kolejnych metod pod delegat**
+> * **+=** / **-=**
+
