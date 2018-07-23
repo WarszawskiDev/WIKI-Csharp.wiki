@@ -34,8 +34,12 @@
 > * **void saveOrUpdate(Object object)** - dobiera sobie save() lub update() w zależności, czy obiekt jest transient czy persistent
 > * **void update(Object object)** - przy pomocy identyfikatora robi z instancji detached ponownie persistent
 
+### Mapowanie obiektów na typ w bazie
+[[tutaj]](https://www.tutorialspoint.com/hibernate/hibernate_mapping_types.htm)
 
 
+### First/Second/Query level cache
+[[tutaj]](https://www.tutorialspoint.com/hibernate/hibernate_caching.htm)
 
 ---
 ### Dokumentacje
