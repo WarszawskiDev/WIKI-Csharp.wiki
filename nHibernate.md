@@ -33,6 +33,7 @@
 > * **Serializable save(Object object)** - zapisuje dane do bazy. Zmienia z transient na persistent najpierw generując identyfikator
 > * **void saveOrUpdate(Object object)** - dobiera sobie save() lub update() w zależności, czy obiekt jest transient czy persistent
 > * **void update(Object object)** - przy pomocy identyfikatora robi z instancji detached ponownie persistent
+> * **void update(Object object)** - przy pomocy identyfikatora robi z instancji detached ponownie persistent
 
 ### Mapowanie obiektów na typ w bazie
 [[tutaj]](https://www.tutorialspoint.com/hibernate/hibernate_mapping_types.htm)
@@ -41,7 +42,12 @@
 ### First/Second/Query level cache
 [[tutaj]](https://www.tutorialspoint.com/hibernate/hibernate_caching.htm)
 
+### Batch processing - jak używać i jak włączyć.
+> Przydatne jak masz dużo insertów do bazy i dostajesz **OutOfMemoryException**
+[[tutaj]](https://www.tutorialspoint.com/hibernate/hibernate_batch_processing.htm)
+
 ---
 ### Dokumentacje
+[Najlepsza posiadająca wszystko - koniecznie do przeczytania wolnym czasem](http://nhibernate.info/doc/nhibernate-reference/index.html)
 [Świetna dokumentacja](https://www.tutorialspoint.com/hibernate/hibernate_criteria_queries.htm)
 [Świetna dokumentacja v2](https://www.tutorialspoint.com/nhibernate/nhibernate_overview.htm)
