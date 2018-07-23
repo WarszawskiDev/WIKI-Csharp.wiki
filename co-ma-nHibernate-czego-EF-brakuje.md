@@ -21,3 +21,14 @@
 > * System.Collections.Generic.IDictionary
 > * System.Collections.Generic.ISet<T>
 > * lub własnego implementującego: NHibernate.UserType.IUserCollectionType.
+
+**EF próbuje udawać, że nie ma czegoś takiego jak baz i SQL**
+> * EF próbuje ogarniać wszystko za nas i często ssie wydajnościowo przez to
+> * nHibernate pozwalaja na definiowanie typów joinów, podzapytań, korzystanie z funkcji agregujących, nawet stosowanie having
+
+**Zdarzenia**
+> * NHibernate ofertuje ponad 20 zdarzeń: insert, update, load, delete, flush w wersji przed i po wykonaniu operacji, do tego zdarzenia dla kolekcji i właściwie wszystkich metod, które udostępnia ISession (np. SaveOrUpdate albo Merge). Dzięki temu wystarczy się podpiąć i wykonać jakąś logikę przed lub po operacji wykonanej przez biliotekę. Za pomocą zdarzeń pre* można też zastąpić domyślne zachowanie NHibernate
+> * EF ma dwa zdarzenia
+
+**Globalne filtry**
+> * nHibernate pozwala na dodawanie globalnie jakiegoś filtru do zapytania o obiekt
