@@ -30,7 +30,7 @@
 > * **boolean isConnected()** - Sprawdza, czy Session jest nadal podłączone do bazy (zawsze open)
 > * **boolean isDirty()** - Sprawdza, czy Session ma jakieś zmiany, które muszą zostać zsynchronizowane z bazą danych
 > * **boolean isOpen()** - Sprawdza, czy Session jest nadal otwarte (może byc open, ale nie być connected)
-> * **Serializable save(Object object)** - zapisuje dane do bazy. Zmienia z transient na persistent najpierw generując identyfikator
+> * **Serializable save(Object object)** - zapisuje dane do bazy. Zmienia z transient na persistent najpierw generując identyfikator. Zapisuje tylko główne entity i nie działa transakcyjnie. Generalnie ssie i lepiej jest używać zamiast tego flush()
 > * **void saveOrUpdate(Object object)** - dobiera sobie save() lub update() w zależności, czy obiekt jest transient czy persistent
 > * **void update(Object object)** - przy pomocy identyfikatora robi z instancji detached ponownie persistent
 
