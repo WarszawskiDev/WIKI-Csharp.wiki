@@ -48,6 +48,6 @@
 
 ---
 ### Dokumentacje
-[Najlepsza posiadająca wszystko - koniecznie do przeczytania wolnym czasem](http://nhibernate.info/doc/nhibernate-reference/index.html)
-[Świetna dokumentacja](https://www.tutorialspoint.com/hibernate/hibernate_criteria_queries.htm)
-[Świetna dokumentacja v2](https://www.tutorialspoint.com/nhibernate/nhibernate_overview.htm)
+* [Najlepsza posiadająca wszystko - koniecznie do przeczytania wolnym czasem](http://nhibernate.info/doc/nhibernate-reference/index.html)
+* [Świetna dokumentacja](https://www.tutorialspoint.com/hibernate/hibernate_criteria_queries.htm)
+* [Świetna dokumentacja v2](https://www.tutorialspoint.com/nhibernate/nhibernate_overview.htm)
