@@ -12,7 +12,7 @@
 > * Główną funkcją Session jest, create, read, and delete operations for instances of mapped entity classes.
 
 **3 stany istnienia instancji**
-> * **transient** - nowa instancja klasy, niepowiązana z Session i nie ma reprezentacji w bazie i nie ma nadanego jeszcze Idka prze nHibernate
+> * **transient** - nowa instancja klasy, niepowiązana z Session i nie ma reprezentacji w bazie i nie ma nadanego jeszcze Idka prze nHibernate. Siedzi już w modelu, ale robi się persistent dopiero jak zwywołamy metodę Save() na context
 > * **persistent** - jest połączona z sesją, posiada reprezentację w bazie, posiada identyfikator
 > * **detached** − jak zamkniemy Session, to persistent instances zrobią się detached
 
@@ -22,9 +22,19 @@
 > * **cancelQuery()** - przerywa wykonanie obecnego query
 > * **clear()** - czyści w pełni Session
 > * **close()** - zamyka połączenie do bazy i czyści Session
-> * **** - 
-> * **** - 
-> * **** - 
+> * **Serializable getIdentifier(Object object)** - zwraca wartość identyfikatora dla przekazanego obiektu, jeżeli znajduje się w sesji
+> * **void delete(Object object)** - Usuwa instancję z datastore
+> * **SessionFactory getSessionFactory()** - Pobiera SessionFactory otworzone przez sesję
+> * **void refresh(Object object)** - Ponownie odczytuje stan instancji z bazy
+> * **Transaction getTransaction()** - Pobiera transakcję powiązaną z połączeniem Session
+> * **boolean isConnected()** - Sprawdza, czy Session jest nadal podłączone do bazy (zawsze open)
+> * **boolean isDirty()** - Sprawdza, czy Session ma jakieś zmiany, które muszą zostać zsynchronizowane z bazą danych
+> * **boolean isOpen()** - Sprawdza, czy Session jest nadal otwarte (może byc open, ale nie być connected)
+> * **Serializable save(Object object)** - zapisuje dane do bazy. Zmienia z transient na persistent najpierw generując identyfikator
+> * **void saveOrUpdate(Object object)** - dobiera sobie save() lub update() w zależności, czy obiekt jest transient czy persistent
+> * **void update(Object object)** - przy pomocy identyfikatora robi z instancji detached ponownie persistent
+
+
 
 
 ---
