@@ -33,7 +33,10 @@
 > * **Serializable save(Object object)** - zapisuje dane do bazy. Zmienia z transient na persistent najpierw generując identyfikator
 > * **void saveOrUpdate(Object object)** - dobiera sobie save() lub update() w zależności, czy obiekt jest transient czy persistent
 > * **void update(Object object)** - przy pomocy identyfikatora robi z instancji detached ponownie persistent
-> * **void update(Object object)** - przy pomocy identyfikatora robi z instancji detached ponownie persistent
+
+> * **flush()** - wrzuca persisting current session changes do bazy
+> * **commit()** - używany przy transakcjach. Robi flush, potem zapisuje dokonane zmiany i zamyka transakcję
+> * **rollback()** - używany przy transakcjach. wycofuje zmiany dokonane w transakcji
 
 ### Mapowanie obiektów na typ w bazie
 [[tutaj]](https://www.tutorialspoint.com/hibernate/hibernate_mapping_types.htm)
