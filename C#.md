@@ -63,8 +63,13 @@ Lock służy do blokowania dostępu do bloku kodu jedynie dla jednego wątku. Za
 ## Operatory
 
 
-**as**
+object **as** type
 > * Rzutuje obiekt na typ/klasę
+> * Jak obiekt nie jest typu type, to zwraca null
+
+**(type)object**
+> * Rzutuje obiekt na typ/klasę
+> * Jak obiekt nie jest typu type, to zwraca InvalidCastException
 
 **is**
 > * Sprawdza, czy obiekt jest danego typu. Porównuje obiekt z typem. Zwraca **boolean**
