@@ -21,3 +21,12 @@
 > * Systemowi brakuje pamięci
 > * Gdy obiektów na stercie zarządzalnej jest za dużo
 > * Po wywołaniu metody GC.Collect(), ale nie jest ona potrzebna tak naprawdę. Używa się jej do testów lub w sytuacjach wyjątkowych
+
+### kalsa abstrakcyjna vs interfejs
+**Interfejs | klasa abstrakcyjna**
+
+* nie jest klasą | jest klasą
+* nie może mieć zdefiniowanych metod | może mieć zdefiniowane metody
+* nie może mieć zdefiniowanych pól | może mieć zdefiniowane pola
+* można implementować wiele | można dziedziczyć po jednej
+* zawsze publiczne modyfikatory | akceptuje wszystkie modyfikatory
