@@ -51,13 +51,13 @@ Lock służy do blokowania dostępu do bloku kodu jedynie dla jednego wątku. Za
 
 
 **in**
-> * ---
+> * mówi, że obiekt jest inicializowany przed wywołaniem funkcji. Jest to parametr tylko wejściowy
 
 **out**
-> * ---
+> * obiekt musi być zadeklarowany, ale zainicjowany może być dopiero w funkcji, dlatego tylko wychodzi z funckji
 
 **ref**
-> * --- 
+> * mówi kompilatorowie, że obiekt jest initializowany przed wywołaniem funkcji, przez co wchodzi do funkcji już z wartościa i potem wychodzi z funckji z nową wartością
 
 
 ## Operatory
