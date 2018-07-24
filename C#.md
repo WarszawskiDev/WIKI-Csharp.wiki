@@ -314,12 +314,22 @@ Lock służy do blokowania dostępu do bloku kodu jedynie dla jednego wątku. Za
 
 **IEnumerable**
 > * najpierw pobiera wszystkie dane z serwera do pamięci aplikacji i dopiero potem je filtruje
-> * przez to, że pobeira wszystko, to trochę zaśmieca pamięć
+> * przez to, że pobiera wszystko, to trochę zaśmieca pamięć
 > * można odwoływać się po indexach
 > * jest wolniejszy od IQueryable
+> * generalnie jak poruszamy się na danych w obrębie pamięci, to IEnumerable jest okej. Jak pytamy bazę, to zawsze używajmy IQeryable
+> * z domysłu można po nim chodzić pętlą foreach
+> * uzywamy go tylko wtedy gdy musimy po prostu przeglądać dane bez modyfikacji
+> * 
 
 **IQueryable**
 > * najpierw filtruje dane po stronie serwera, dopiero potem wysyła je do klienta
+> * nie można po nim chodzić pętlą foreach, ale wystarczy użyć metody GetEnumerator() i już można
+> * zawsze używajmy jak piszemy zapytania do bazy
 
 **ICollection**
-> * dziedziczy z **IEnumerable**, jedyna różnica jest taka, że nie można odwoływać się po indexach
+> * dziedziczy z **IEnumerable**, nie można odwoływać się po indexach
+> * służy do list obiektów po których chcemy iterować i je modyfikować, usuwać, dodawać do kolekcji
+
+**IList**
+> * implementuje ICollection. Dodaje mozliwość odwoływania się po indexach, dzięki czemu możemy obiekty trzymać w pewnej ustalonej kolejności. Sortować itp. itd.
