@@ -315,12 +315,11 @@ Lock służy do blokowania dostępu do bloku kodu jedynie dla jednego wątku. Za
 **IEnumerable**
 > * najpierw pobiera wszystkie dane z serwera do pamięci aplikacji i dopiero potem je filtruje
 > * przez to, że pobiera wszystko, to trochę zaśmieca pamięć
-> * można odwoływać się po indexach
 > * jest wolniejszy od IQueryable
 > * generalnie jak poruszamy się na danych w obrębie pamięci, to IEnumerable jest okej. Jak pytamy bazę, to zawsze używajmy IQeryable
 > * z domysłu można po nim chodzić pętlą foreach
-> * uzywamy go tylko wtedy gdy musimy po prostu przeglądać dane bez modyfikacji
-> * 
+> * pobiera element po elemencie, a nie całą kolekcję na raz
+> * jeśli nie potrzebujesz pobrać wszystkich elementów jednocześnie, tylko w momencie gdy chcesz je wykorzystać, to jest lepsze
 
 **IQueryable**
 > * najpierw filtruje dane po stronie serwera, dopiero potem wysyła je do klienta
