@@ -311,3 +311,15 @@ Lock służy do blokowania dostępu do bloku kodu jedynie dla jednego wątku. Za
 **Czym sa indeksery**
 > * Indeksery zapewniają dostęp do List taki jak do Tablic, czyli po indeksie
 > public T this[int t] { get { return myArr[t]; } set { myArr[t] = value; } } myArr - **pole** klasy
+
+**IEnumerable**
+> * najpierw pobiera wszystkie dane z serwera do pamięci aplikacji i dopiero potem je filtruje
+> * przez to, że pobeira wszystko, to trochę zaśmieca pamięć
+> * można odwoływać się po indexach
+> * jest wolniejszy od IQueryable
+
+**IQueryable**
+> * najpierw filtruje dane po stronie serwera, dopiero potem wysyła je do klienta
+
+**ICollection**
+> * dziedziczy z **IEnumerable**, jedyna różnica jest taka, że nie można odwoływać się po indexach
