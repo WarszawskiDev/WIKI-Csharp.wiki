@@ -32,6 +32,7 @@
 ---
 
 * 1. Lokalne funkcje wewnątrz metody
+>
 
 * 2. Binary literals - można pisać liczby binarnie
 > np. zamiast int a = 9 piszemy int a = 0b1001
