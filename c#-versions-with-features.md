@@ -43,4 +43,8 @@
 * 4 . Pattern Matching - wydobywa wartość z parametru, jeżeli jest on określonym typem
 > var s1 = word is string x ? x : "not a string";
 
-* 5 . 
+* 5 . Static main
+> metoda main statyczna
+
+* 6 . Krotki
+> Touple
