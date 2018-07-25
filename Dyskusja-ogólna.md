@@ -36,3 +36,7 @@
 > * Jak wykonamy płytką kopię klasy zawierającą pola z typami referencyjnymi, to pole to będzie zawierało w w oryginale i kopii referencję od tego samego obiektu i możemy mięc niestety problem, bo jak zmienimy coś w tym obiekcie w kopii, to zmieni się również w oryginale
 > * przy głębokiej kopii obiektu sami musimy zadbać o to w jaki sposób obiekt będzie klonowany. NIE korzystamy z metody MemberwiseClone.
 
+### Wstrzykiwanie przez referencję vs wstrzykiwanie przez wartość
+> * Przez referencję możemy wstrzykiwać przy pomocy **ref** lub **out**
+> * Jak wstrzykujemy typ referencyjny normalnie, to wstrzykiwany jest zawsze referencyjne i zmiany widać po wyjściu z klasy. Generalnie w środku metody jest nowa deklaracja z przypisaną tą samą referencją
+> * Jak przekażemy typ referencyjny przez ref i nadpiszemy w metodzie przez new(), to na zewnątrz referencja też się zmieni
