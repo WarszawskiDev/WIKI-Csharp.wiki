@@ -40,3 +40,7 @@
 > * Przez referencję możemy wstrzykiwać przy pomocy **ref** lub **out**
 > * Jak wstrzykujemy typ referencyjny normalnie, to wstrzykiwany jest zawsze referencyjne i zmiany widać po wyjściu z klasy. Generalnie w środku metody jest nowa deklaracja z przypisaną tą samą referencją
 > * Jak przekażemy typ referencyjny przez ref i nadpiszemy w metodzie przez new(), to na zewnątrz referencja też się zmieni
+
+### silne typowanie
+> * int i = 1;
+> * i == "1" //w c# błąd, bo jest silnie typowany. W js przejdzie, bo nie jest
