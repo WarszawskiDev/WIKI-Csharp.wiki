@@ -293,6 +293,9 @@ object **as** type
 > !!!DOCZYTAJ KONIECZNIE!!!
 
 
+## Object.ReferenceEquals()
+> sprawdza, czy dwie referencje odwołują się do tego samego obiektu
+
 ## Pozostałe
 
 
