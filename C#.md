@@ -65,6 +65,7 @@ Lock służy do blokowania dostępu do bloku kodu jedynie dla jednego wątku. Za
 
 object **as** type
 > * Rzutuje obiekt na typ/klasę
+> * najpierw sprawdza, czy obiekt jest tego typu
 > * Jak obiekt nie jest typu type, to zwraca null
 
 **(type)object**
