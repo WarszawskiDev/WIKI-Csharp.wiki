@@ -30,3 +30,9 @@
 * nie może mieć zdefiniowanych pól | może mieć zdefiniowane pola
 * można implementować wiele | można dziedziczyć po jednej
 * zawsze publiczne modyfikatory | akceptuje wszystkie modyfikatory
+
+###  DeepCopy (głęboka kopia) vs ShallowCopy(płytka kopia)
+> * płytką kopię stosujemy, jak chcemy skopiować typ prosty/klasę z polami będącymi jedynie typami prostymi. Używamy do tego metody Object.MemberwiseClone(). Implementujemy na klasę interfejs ICloneable() i implementujemy metodę Clone() zwracającą "return MemberwiseClone()" typu object. Po wykonaniu płytkiej kopii otrzymany obiekt musimy rzutować na typ
+> * Jak wykonamy płytką kopię klasy zawierającą pola z typami referencyjnymi, to pole to będzie zawierało w w oryginale i kopii referencję od tego samego obiektu i możemy mięc niestety problem, bo jak zmienimy coś w tym obiekcie w kopii, to zmieni się również w oryginale
+> * przy głębokiej kopii obiektu sami musimy zadbać o to w jaki sposób obiekt będzie klonowany. NIE korzystamy z metody MemberwiseClone.
+
