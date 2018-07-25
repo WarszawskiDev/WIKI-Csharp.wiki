@@ -21,7 +21,7 @@
 * 7 . Await w blokach catch i finally
 > fajnie
 
-* 8. Exception filters - słówko kluczowe when
+* 8 . Exception filters - słówko kluczowe when
 > catch (CustomException exc) when(exc.Message == "")
 
 * 9 . Nameof expressions - umożliwia pobranie nazwy
